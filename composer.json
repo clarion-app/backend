@@ -28,8 +28,9 @@
         }
     ],
     "require": {
+        "laravel/framework": "^11.50|^13.0",
         "laravel/passport": "^13.0",
-        "spatie/laravel-permission": "^6.0@dev",
+        "spatie/laravel-permission": "^6.0|^8.0",
         "dedoc/scramble": "dev-main",
         "clarion-app/eloquent-multichain-bridge": "dev-main",
         "clarion-app/llm-client": "dev-main",
